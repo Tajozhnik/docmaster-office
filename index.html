@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ДокМастер Office — Политика конфиденциальности</title>
+<meta name="description" content="ДокМастер Office — офлайн-инструмент для PDF и документов. Политика конфиденциальности: приложение работает без интернета и не собирает персональные данные." />
+<style>
+  :root {
+    --bg: #0f1216;
+    --card: #171c22;
+    --card-2: #1d242c;
+    --text: #e6e9ee;
+    --muted: #9aa4b2;
+    --accent: #4c8dff;
+    --border: #283039;
+    --ok: #46c08a;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 0 20px; }
+
+  header {
+    padding: 56px 0 40px;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+    background: radial-gradient(1200px 400px at 50% -120px, rgba(76,141,255,0.18), transparent 70%);
+  }
+  .logo {
+    width: 72px; height: 72px; border-radius: 18px;
+    background: linear-gradient(145deg, #4c8dff, #2b5fd1);
+    display: inline-flex; align-items: center; justify-content: center;
+    font-size: 34px; margin-bottom: 18px;
+    box-shadow: 0 10px 30px rgba(43,95,209,0.35);
+  }
+  h1 { font-size: 30px; margin: 0 0 8px; letter-spacing: -0.3px; }
+  .tagline { color: var(--muted); font-size: 16px; margin: 0; }
+
+  .badges { margin: 22px 0 4px; display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+  .badge {
+    font-size: 13px; color: var(--text); background: var(--card-2);
+    border: 1px solid var(--border); padding: 6px 12px; border-radius: 999px;
+  }
+  .badge b { color: var(--ok); }
+
+  .lang { margin-top: 26px; display: inline-flex; background: var(--card); border: 1px solid var(--border); border-radius: 999px; padding: 4px; }
+  .lang button {
+    border: 0; background: transparent; color: var(--muted);
+    padding: 7px 18px; border-radius: 999px; cursor: pointer; font-size: 14px; font-weight: 600;
+  }
+  .lang button.active { background: var(--accent); color: #fff; }
+
+  main { padding: 40px 0 24px; }
+  section.policy { display: none; }
+  section.policy.active { display: block; }
+
+  .updated { color: var(--muted); font-size: 14px; margin-bottom: 26px; }
+
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 22px 24px; margin: 0 0 16px;
+  }
+  .card h2 { font-size: 19px; margin: 0 0 10px; }
+  .card h2 .ic { margin-right: 8px; }
+  .card p { margin: 0 0 10px; color: #d4d9e0; }
+  .card p:last-child { margin-bottom: 0; }
+  ul { margin: 6px 0 0; padding-left: 20px; }
+  li { margin-bottom: 7px; color: #d4d9e0; }
+  .pill { display:inline-block; font-size:12px; font-weight:600; padding:2px 9px; border-radius:6px; background:var(--card-2); border:1px solid var(--border); color:var(--text); margin-right:4px;}
+
+  .highlight { border-left: 3px solid var(--ok); }
+  .note { color: var(--muted); font-size: 14px; }
+
+  footer { border-top: 1px solid var(--border); padding: 28px 0 50px; text-align: center; color: var(--muted); font-size: 14px; }
+  footer a { font-weight: 600; }
+  code { background: var(--card-2); padding: 1px 6px; border-radius: 5px; font-size: 13px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="logo">📄</div>
+    <h1>ДокМастер Office</h1>
+    <p class="tagline">Офлайн-инструмент для PDF и документов</p>
+    <div class="badges">
+      <span class="badge"><b>✓</b> Офлайн</span>
+      <span class="badge"><b>✓</b> Без рекламы</span>
+      <span class="badge"><b>✓</b> Бесплатно</span>
+      <span class="badge"><b>✓</b> Без аккаунта</span>
+    </div>
+    <div class="lang">
+      <button id="btn-ru" class="active" onclick="setLang('ru')">Русский</button>
+      <button id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <!-- ================= RU ================= -->
+    <section id="ru" class="policy active">
+      <h2 style="font-size:24px;margin:0 0 4px;">Политика конфиденциальности</h2>
+      <p class="updated">Обновлено: 1 июня 2026 г. · Разработчик: tajozhnik · Контакт: <a href="mailto:cryptoungated@gmail.com">cryptoungated@gmail.com</a></p>
+
+      <div class="card highlight">
+        <h2><span class="ic">🔒</span>Коротко</h2>
+        <p>ДокМастер Office работает полностью на вашем устройстве. Приложение <b>не собирает персональные данные</b>, не использует собственный сервер, не показывает рекламу и не требует регистрации. Все операции с документами выполняются локально, файлы никуда не загружаются.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="ic">📵</span>Какие данные мы собираем</h2>
+        <p>Никаких. Разработчик не получает и не хранит ваши документы, имена файлов, контакты, местоположение, идентификаторы устройства или рекламные идентификаторы. Аналитики и трекеров в приложении нет.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="ic">💾</span>Что хранится локально на устройстве</h2>
+        <ul>
+          <li>Список недавних и избранных файлов (ссылка, имя, размер, дата) — для удобной навигации.</li>
+          <li>История операций (тип, статус, время) — без содержимого документов.</li>
+          <li>Кеш миниатюр и временные файлы — очищаются автоматически и вручную в настройках.</li>
+          <li>Созданные вами подписи — в зашифрованном хранилище Android (Keystore, AES-256).</li>
+        </ul>
+        <p class="note">Эти данные не покидают устройство и удаляются при очистке данных или удалении приложения.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="ic">🛠️</span>Обработка документов</h2>
+        <p>Просмотр, конвертация (DOCX/XLSX/PPTX/TXT/CSV ↔ PDF), сжатие, объединение, разделение, подпись, аннотации, защита паролем, извлечение текста и сканирование — всё выполняется <b>локально на устройстве</b>. Интернет для этих функций не требуется.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="ic">🔑</span>Разрешения</h2>
+        <ul>
+          <li><span class="pill">CAMERA</span> Только для функции «Сканировать»: съёмка страниц с последующей локальной сборкой в PDF. Снимки остаются на устройстве.</li>
+          <li><span class="pill">POST_NOTIFICATIONS</span> Уведомления о завершении фоновых операций (конвертация, распознавание текста). Реклама и рассылки не отправляются.</li>
+          <li><span class="pill">INTERNET</span> Используется <b>только</b> опциональным ИИ-ассистентом (см. ниже). Без него интернет не задействуется.</li>
+        </ul>
+        <p class="note">Приложение не запрашивает доступ к файловому хранилищу целиком: файлы открываются и сохраняются через системный выбор Android (Storage Access Framework).</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="ic">🤖</span>Опциональный ИИ-ассистент (свой ключ)</h2>
+        <p>ИИ-функции выключены по умолчанию. Чтобы ими пользоваться, вы сами подключаете API-ключ выбранного вами стороннего ИИ-провайдера в настройках.</p>
+        <ul>
+          <li>Текст документа отправляется напрямую <b>выбранному вами провайдеру</b> и только после явного подтверждения в диалоге.</li>
+          <li>Ваш ключ хранится в зашифрованном виде на устройстве и никуда, кроме вашего провайдера, не передаётся.</li>
+          <li>Разработчик не оплачивает запросы и не имеет к ним доступа. Обработка данных регулируется политикой выбранного провайдера.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2><span class="ic">⚙️</span>Ваши права</h2>
+        <ul>
+          <li>Очистить кеш и удалить историю операций — в настройках приложения.</li>
+          <li>Отключить ИИ-функции — в настройках (по умолчанию выключены).</li>
+          <li>Полностью удалить данные — очистив данные приложения или удалив его.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2><span class="ic">📝</span>Изменения</h2>
+        <p>Политика может обновляться. Дата последнего изменения указана выше. Если в будущих версиях появятся сбор данных, аналитика или реклама, политика будет обновлена до выпуска.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="ic">✉️</span>Контакты</h2>
+        <p>По вопросам конфиденциальности: <a href="mailto:cryptoungated@gmail.com">cryptoungated@gmail.com</a></p>
+      </div>
+    </section>
+
+    <!-- ================= EN ================= -->
+    <section id="en" class="policy">
+      <h2 style="font-size:24px;margin:0 0 4px;">Privacy Policy</h2>
+      <p class="updated">Last updated: June 1, 2026 · Developer: tajozhnik · Contact: <a href="mailto:cryptoungated@gmail.com">cryptoungated@gmail.com</a></p>
+
+      <div class="card highlight">
+        <h2><span class="ic">🔒</span>In short</h2>
+        <p>DocMaster Office runs entirely on your device. The app <b>does not collect personal data</b>, has no server of its own, shows no ads, and requires no account. All document operations are performed locally and files are never uploaded.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="ic">📵</span>What we collect</h2>
+        <p>Nothing. The developer does not receive or store your documents, file names, contacts, location, device identifiers, or advertising IDs. The app contains no analytics or trackers.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="ic">💾</span>What is stored locally on your device</h2>
+        <ul>
+          <li>A list of recent and favorite files (URI, name, size, date) for convenient navigation.</li>
+          <li>Operation history (type, status, time) — without document content.</li>
+          <li>Thumbnail cache and temporary files — cleared automatically and manually in settings.</li>
+          <li>Signatures you create — in encrypted Android storage (Keystore, AES-256).</li>
+        </ul>
+        <p class="note">This data never leaves your device and is removed when you clear app data or uninstall the app.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="ic">🛠️</span>Document processing</h2>
+        <p>Viewing, conversion (DOCX/XLSX/PPTX/TXT/CSV ↔ PDF), compression, merging, splitting, signing, annotations, password protection, text extraction, and scanning are all performed <b>locally on the device</b>. No internet connection is required for these features.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="ic">🔑</span>Permissions</h2>
+        <ul>
+          <li><span class="pill">CAMERA</span> Used only for the "Scan" feature: capturing pages that are then assembled into a PDF locally. Photos stay on the device.</li>
+          <li><span class="pill">POST_NOTIFICATIONS</span> Notifications about completed background operations (conversion, text recognition). No ads or marketing messages are sent.</li>
+          <li><span class="pill">INTERNET</span> Used <b>only</b> by the optional AI assistant (see below). Without it, no network access is used.</li>
+        </ul>
+        <p class="note">The app does not request full storage access: files are opened and saved through the Android system picker (Storage Access Framework).</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="ic">🤖</span>Optional AI assistant (bring your own key)</h2>
+        <p>AI features are disabled by default. To use them, you connect an API key for a third-party AI provider of your choice in the settings.</p>
+        <ul>
+          <li>Document text is sent directly to <b>the provider you chose</b>, and only after you explicitly confirm in a dialog.</li>
+          <li>Your key is stored encrypted on the device and is never sent anywhere except to your provider.</li>
+          <li>The developer does not pay for or have access to these requests. Data handling is governed by your chosen provider's policy.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2><span class="ic">⚙️</span>Your rights</h2>
+        <ul>
+          <li>Clear the cache and delete operation history in the app settings.</li>
+          <li>Disable AI features in settings (off by default).</li>
+          <li>Remove all data by clearing app data or uninstalling the app.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2><span class="ic">📝</span>Changes</h2>
+        <p>This policy may be updated. The last modified date is shown above. If future versions introduce data collection, analytics, or ads, this policy will be updated before release.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="ic">✉️</span>Contact</h2>
+        <p>For privacy questions: <a href="mailto:cryptoungated@gmail.com">cryptoungated@gmail.com</a></p>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    ДокМастер Office · © 2026 tajozhnik · <a href="mailto:cryptoungated@gmail.com">cryptoungated@gmail.com</a>
+  </div>
+</footer>
+
+<script>
+  function setLang(lang) {
+    var ru = document.getElementById('ru');
+    var en = document.getElementById('en');
+    var bRu = document.getElementById('btn-ru');
+    var bEn = document.getElementById('btn-en');
+    var isRu = lang === 'ru';
+    ru.classList.toggle('active', isRu);
+    en.classList.toggle('active', !isRu);
+    bRu.classList.toggle('active', isRu);
+    bEn.classList.toggle('active', !isRu);
+    document.documentElement.lang = lang;
+    try { localStorage.setItem('dm_lang', lang); } catch (e) {}
+  }
+  (function () {
+    var saved;
+    try { saved = localStorage.getItem('dm_lang'); } catch (e) {}
+    if (!saved) saved = (navigator.language || 'ru').slice(0, 2) === 'en' ? 'en' : 'ru';
+    setLang(saved);
+  })();
+</script>
+</body>
+</html>
